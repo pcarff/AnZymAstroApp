@@ -29,6 +29,9 @@ To use the system, you will need:
 
 ## 3. Step-by-Step Operations
 
+![AstroCameraRemote Home Screen](docs/images/home_ui_mockup.png)
+
+
 ### Step 3.1: Start the Imager (Telescope Device)
 1. On the device attached to your telescope, tap **Imager Mode** on the home screen.
 2. The server will start automatically:
@@ -70,6 +73,8 @@ To use the system, you will need:
 |                       |  [ START SEQUENCE ]             |
 +--------------------------------------------------------+
 ```
+
+![AstroCameraRemote Controller UI](docs/images/controller_ui_mockup.png)
 
 ### 4.1 Live Framing & Focusing
 * **Star Selection & Zoom Loupe**: Tapping on the live preview screen will place a focus box over the tapped location. A dedicated **Zoom Loupe** panel will appear, displaying a close-up cropped view of that exact area. Use this to monitor a bright star while focusing.
