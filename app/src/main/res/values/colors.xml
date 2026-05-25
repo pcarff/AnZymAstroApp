@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Premium Dark Theme Colors -->
+    <color name="bg_dark">#08080A</color>
+    <color name="surface_dark">#121216</color>
+    <color name="surface_card">#1A1A22</color>
+    
+    <color name="primary_orange">#FF5722</color>
+    <color name="primary_red">#D32F2F</color>
+    <color name="accent_red">#FF1744</color>
+    
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9E9E9E</color>
+    <color name="text_muted">#666666</color>
+    
+    <!-- Red Night Vision Theme Colors -->
+    <color name="bg_red_mode">#0A0000</color>
+    <color name="surface_red_mode">#1A0000</color>
+    <color name="surface_card_red_mode">#2A0000</color>
+    <color name="text_primary_red_mode">#FF3333</color>
+    <color name="text_secondary_red_mode">#AA0000</color>
+    <color name="text_muted_red_mode">#550000</color>
+    
+    <!-- Utilities -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

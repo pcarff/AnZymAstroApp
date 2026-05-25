@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">AstroCameraRemote</string>
+    <string name="title_activity_main">Astro Camera Remote</string>
+    <string name="imager_mode">Imager Mode (Server)</string>
+    <string name="imager_mode_desc">Mount this device on your telescope. It will host the camera server and listen for control commands.</string>
+    <string name="controller_mode">Controller Mode (Client)</string>
+    <string name="controller_mode_desc">Keep this device in your hand. Scan and connect to the imaging phone on the telescope to control it remotely.</string>
+    <string name="night_mode_red">Night Mode (Red)</string>
+</resources>
